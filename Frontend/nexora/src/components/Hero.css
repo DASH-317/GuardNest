@@ -1,0 +1,57 @@
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px;
+}
+
+.overlay h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.overlay p {
+  margin: 20px 0;
+}
+
+.overlay button {
+  background: orange;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #aaa;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: orange;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(to bottom, #000000, #0a1a2f);
+}
